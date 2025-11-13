@@ -1,0 +1,2 @@
+# Wglgamingsquad.com
+Hello
